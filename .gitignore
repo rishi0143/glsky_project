@@ -1,0 +1,4 @@
+
+# Ignore Terraform downloaded modules and providers
+/terraform/.terraform/
+**/.terraform/**
